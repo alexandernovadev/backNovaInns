@@ -42,8 +42,8 @@ export class BookingsService {
     // Tope: ?limit=100000 no es una consulta legítima (ver MAX_LIMIT)
     const limit = Math.min(Math.max(query.limit ?? 20, 1), MAX_LIMIT);
 
-    // La lista es por fecha de entrada, pero los CHECK-OUT terminados caen al
-    // final. Se pagina dentro de la agregación para que el orden sea estable
+    // La lista es por fecha de entrada, pero los CHECK-OUT ya PAGADOS caen al
+    // final (un CHECK-OUT con saldo pendiente sigue arriba para cobrarlo). Se pagina dentro de la agregación para que el orden sea estable
     // entre páginas, y después se poblan solo los ids de la página.
     const [facet] = await this.bookingModel.aggregate<{
       data: { _id: unknown }[];
@@ -52,7 +52,18 @@ export class BookingsService {
       { $match: filter },
       {
         $addFields: {
-          __done: { $cond: [{ $eq: ['$stay.status', 'CHECK-OUT'] }, 1, 0] },
+          __done: {
+            $cond: [
+              {
+                $and: [
+                  { $eq: ['$stay.status', 'CHECK-OUT'] },
+                  { $eq: ['$billing.status', 'PAGADO'] },
+                ],
+              },
+              1,
+              0,
+            ],
+          },
         },
       },
       { $sort: { __done: 1, 'stay.checkIn': 1, _id: 1 } },
