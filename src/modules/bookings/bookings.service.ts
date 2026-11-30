@@ -162,7 +162,7 @@ export class BookingsService {
     return paginate(this.bookingModel, {
       filter,
       select:
-        'stay.checkIn stay.checkOut stay.status billing.totalAmount group.host.fullName',
+        'stay.checkIn stay.checkOut stay.status billing.totalAmount billing.platform group.host.fullName',
       page: 1,
       // El calendario dibuja el rango completo: necesita más que una tabla, pero
       // no un sinfín (antes era 9999 sin tope)
