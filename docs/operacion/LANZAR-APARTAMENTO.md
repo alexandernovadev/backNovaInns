@@ -158,3 +158,57 @@ Todo queda "pendiente" en revisión de Google, de 10 min a 1–2 días.
 - [ ] Google Business: crear la ficha → el usuario verifica → fotos, portada, logo, web, WhatsApp → link de reseña.
 - [ ] Respuesta rápida de WhatsApp con el link de reseña de cada apartamento (opcional).
 - [ ] Rutina diaria: incluir Sal Gamma en las revisiones de llegadas y salidas y en los bloqueos cruzados.
+
+---
+
+## 10. Fotos de los apartamentos (celular + IA, sin fotógrafo)
+
+El dueño decidió **no contratar fotógrafo**: las fotos se toman con su celular y se mejoran con IA. **Sesión de renovación planeada para la semana del 7–13 dic 2026, en TODOS los apartamentos**, porque cambiaron cosas desde las fotos actuales.
+
+**Cuántas fotos:**
+- Airbnb pide mínimo 5 y permite hasta 100.
+- Lo recomendado son **20–30 de calidad**: cada espacio con su foto asignada en el recorrido de Airbnb y 2–3 por habitación o sala.
+- En dic 2026 Catedral tenía 22 y FullLife 24, así que la cantidad está bien. Lo que mueve las reservas son **las 5 primeras** y la **portada**.
+
+Guía por espacio:
+
+| Espacio | Fotos |
+|---|---|
+| Sala / comedor | 3–4 |
+| Cada habitación | 2–3 |
+| Cocina | 2–3 |
+| Baño | 1–2 c/u |
+| Vista / balcón | 1–2 |
+| Fachada / entrada / parqueadero | 1–2 |
+| Detalles "lifestyle" (mata, café, toallas) | 2–4, **nunca entre las 5 primeras** |
+| Zipaquirá (Catedral de Sal, parque) | 1–3 |
+
+**Orden de las 5 primeras:**
+1. La más impactante.
+2. Habitación principal.
+3. Sala.
+4. Cocina.
+5. Baño o vista.
+
+La portada: horizontal, de día y con mucha luz.
+
+**Cómo tomarlas (celular):**
+- Entre 10 am y 3 pm, con cortinas abiertas y todas las luces prendidas.
+- Lente 0.5x desde una esquina, a 1–2 pasos de la pared.
+- Celular a la altura del pecho, derecho, con la cuadrícula activada. Las verticales tienen que quedar rectas.
+- HDR activado y foto **siempre horizontal**.
+- Preparar antes: camas tendidas iguales, toallas dobladas, sin cables, bolsas ni cosas personales, tapa del inodoro abajo.
+- Tomar 5–6 por espacio desde ángulos distintos, unas 40–60 por apartamento, para después escoger.
+
+**Flujo de edición:**
+1. El dueño pasa las fotos a Descargas, una carpeta por apartamento.
+2. Claude escoge las mejores 20–25 por apartamento, las endereza y recorta (ffmpeg), y las ajusta de tamaño.
+3. Ajuste de luz y retoques pequeños en **PhotoCraft** (ArtCraft, controlado por Claude vía MCP; ver la memoria `artcraft-setup`):
+   - `filter.cameraRaw`: exposición, bajar altas luces, subir sombras, temperatura un poco más fría.
+   - Quitar enchufes o manchas en pared lisa: selección + `edit.contentAwareFill`.
+   - **No sirve para quitar objetos grandes** (sillas, muebles): deja manchas. Para eso, otra herramienta o volver a tomar la foto.
+4. Fotos con poca luz: **ChatGPT**, un chat nuevo por foto, con el prompt "Mejora la iluminación y nitidez de esta foto de un apartamento, no cambies ni agregues ningún objeto, mueble ni detalle". Revisar que no haya inventado nada.
+5. Apps gratis en el celular como alternativa: Snapseed (perspectiva), Lightroom móvil (Auto + Upright), Borrador mágico de Google Fotos.
+6. Ordenar (5 primeras fuertes) y subir a **Airbnb** (asignando cada foto a su espacio en el recorrido), **Booking**, **WhatsApp** (catálogo) y **Google Business** (fotos + portada).
+
+**Regla con la IA: mejorar sí, inventar no.** Luz, color, enderezar y quitar un cable está bien. Cambiar muebles, agrandar espacios o poner una vista o un cielo falso no: Airbnb lo prohíbe y trae malas reseñas.

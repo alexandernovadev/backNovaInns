@@ -96,6 +96,12 @@ Todo el detalle está en `LANZAR-APARTAMENTO.md` §5–6. Lo más importante:
   - Las fichas de alojamiento no tienen campo de descripción.
   - El **pin del mapa** es un dato aparte de la dirección: que lo ajuste el dueño.
 
+## 6b. Fotos
+
+- Sin fotógrafo: celular del dueño + IA (Claude con ffmpeg y PhotoCraft, más ChatGPT).
+- **Renovación de fotos de todos los apartamentos: semana del 7–13 dic 2026.**
+- Guía completa en `LANZAR-APARTAMENTO.md` §10: 20–30 fotos, 5 primeras fuertes, mejorar sin inventar.
+
 ## 7. Desarrollo (frontNovaInns / backNovaInns)
 
 - **Deploy automático con tag.** Flujo:
