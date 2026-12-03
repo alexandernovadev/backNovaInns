@@ -70,6 +70,8 @@ Los manuales detallados están al lado:
 - **Reserva directa:** crearla en la app con plataforma Directo. Cerrar Booking y Airbnb. Después de crear, revisar que no haya un duplicado (ya pasó que otra sesión o NovaAI creó la misma reserva).
 - **Hora de llegada de Booking:** puede venir corrida 12 h (09:00 que en realidad era 21:00). Contrastar con la hora en que llegó la reserva.
 - **Política:** reservas con máximo 1 mes de anticipación. Las de mucho antes cancelan más. En Booking FullLife, las fechas sin precio se vendían a 132k con "Fully flexible"; por eso se cerraron desde el 13 ene 2027.
+- **Horario:** check-in desde las **3:00 pm**, check-out **11:00 am** (Airbnb).
+- **Mensaje de bienvenida (día antes):** corto y cálido: saludo de Nova Inns + nombre del apto, fechas, check-in 3 pm, dirección y WhatsApp 301 512 7450. **No** pedir hora de llegada ni cédula en ese mensaje (al dueño le parece acosador). En Airbnb el chat es el `div#message_input` (contenteditable); la `textarea` de la derecha es la nota privada de 100 caracteres, no confundirlas.
 - **Precio por persona en Booking:** 3–4 personas sin descuento, 2 personas −10 %, 1 persona −15 %.
 
 ## 5. Cédulas (flujo que el dueño aprobó)
