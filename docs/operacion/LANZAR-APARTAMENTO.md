@@ -200,6 +200,12 @@ La portada: horizontal, de día y con mucha luz.
 - Preparar antes: camas tendidas iguales, toallas dobladas, sin cables, bolsas ni cosas personales, tapa del inodoro abajo.
 - Tomar 5–6 por espacio desde ángulos distintos, unas 40–60 por apartamento, para después escoger.
 
+**Paso 0: video de reconocimiento** (idea del dueño, 2 dic 2026):
+- El dueño graba un video recorriendo cada apartamento: horizontal, lento, 360° por espacio, narrado, 3–5 min. Lo pasa sin comprimir (AirDrop o cable, no WhatsApp) a Descargas como `<apto>.mov`.
+- Claude saca fotogramas con `ffmpeg -i <apto>.mov -vf fps=1/2,scale=1280:-1 frames/%03d.jpg` y el audio con whisper.cpp (modelo en `~/Movies/gympranknova/whisper/`).
+- Con eso entrega un **plan de fotos**: encuadre por espacio con marca de tiempo, qué quitar antes, a qué hora cada cuarto, orden, portada y las 5 primeras, y qué fotos actuales de Airbnb reemplazar.
+- Los fotogramas **no** son fotos finales: solo sirven para planear.
+
 **Flujo de edición:**
 1. El dueño pasa las fotos a Descargas, una carpeta por apartamento.
 2. Claude escoge las mejores 20–25 por apartamento, las endereza y recorta (ffmpeg), y las ajusta de tamaño.
