@@ -108,6 +108,8 @@ Panel: `business.google.com/locations`. La edición se hace desde la búsqueda d
 `ffmpeg -f lavfi -i color=c=0x1c1c1f:s=720x720 -i LogoNovaInns.png -filter_complex "[1]scale=500:-1[l];[0][l]overlay=(W-w)/2:(H-h)/2" -frames:v 1 logo.png`
 
 **Pin del mapa (ojo):** la dirección escrita y el pin son datos distintos. FullLife tenía el pin al otro lado de la Calle 14. Se corrige en Editar perfil → Ubicación → "Ubicación de la empresa" → **Ajustar**: el pin queda fijo en el centro y se arrastra el mapa. **Mejor que lo ponga el usuario**, porque sabe dónde está la puerta (mi intento quedó mal; él lo corrigió el 2 dic 2026). En la ficha nueva, revisar el pin apenas se cree.
+
+**"Dos fichas" en Maps (normal):** al buscar el apartamento salen dos resultados. Uno es la ficha de Google Business ("Guest house", con teléfono y reseñas). El otro es el anuncio de **alquiler vacacional que Google arma con los datos de Booking/Bluepillow** (nombre de Booking + tipo de habitación, ej. "Apartamento Catedral Alfa - Three-Bedroom Apartment", con precios y "Visit site"). Ese segundo no se puede borrar ni editar desde Google Business; se cambia desde Booking. No es un duplicado.
 - La dirección de FullLife en Google tiene campos mal: Suburbio="Casa", Ciudad="La Esmeralda" (debería ser barrio La Esmeralda, ciudad Zipaquirá). No se tocó para no provocar otra verificación.
 
 **Link de reseñas:** `https://www.google.com/local/business/<ID>/promote/reviewsolicitation`; leer `https://g.page/r/...` del texto. Se le manda al huésped en el check-out.
