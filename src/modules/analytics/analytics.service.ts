@@ -136,6 +136,7 @@ export class AnalyticsService {
       pending: number;
       received: number;
       count: number;
+      nights: number;
     }[] = await this.bookingModel.aggregate([
       { $match: match },
       {
@@ -154,6 +155,15 @@ export class AnalyticsService {
           },
           received: { $sum: '$billing.amountReceived' },
           count: { $sum: 1 },
+          // Noches vendidas, contadas en el mes del check-in (igual que la plata)
+          nights: {
+            $sum: {
+              $divide: [
+                { $subtract: ['$stay.checkOut', '$stay.checkIn'] },
+                86400000,
+              ],
+            },
+          },
         },
       },
       { $sort: { _id: 1 } },
@@ -182,6 +192,7 @@ export class AnalyticsService {
         pending: r.pending,
         received: r.received,
         count: r.count,
+        nights: Math.round(r.nights),
       };
     });
   }
