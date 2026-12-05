@@ -32,6 +32,7 @@ Documentos relacionados: `PLAYBOOK-RESERVAS.md` (operación diaria de reservas) 
 2. Capacidad: huéspedes, habitaciones, camas, baños, m².
 3. Precio base por noche y reglas por persona.
 4. Reglas de la casa: mascotas, fiestas, check-in/out, parqueadero.
+5. **Impuestos en Booking: sin IVA** (el dueño no es responsable de IVA). Si en el alta queda "IVA 19 % no incluido", el cliente ve +19 % y la competencia luce más barata. Si quedó puesto, pedir a Booking que lo quite (ver CONOCIMIENTO-IA §4).
 5. Fotos. Si ya están en Airbnb, se sacan de ahí (ver §8).
 6. Si quiere publicar Airbnb ya. **Solo con su orden explícita.**
 
