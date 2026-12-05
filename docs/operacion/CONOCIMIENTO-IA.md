@@ -78,7 +78,7 @@ Los manuales detallados están al lado:
 
 1. Las fotos llegan a `~/Downloads`.
 2. Enderezar y recortar cada cara con ffmpeg (`perspective=x0:y0:x1:y1:x2:y2:x3:y3,scale=1200:757`) y guardarla como PNG en Descargas.
-3. Mejorar en **ChatGPT**, con un **chat nuevo por cada cara** y este prompt exacto: "Mejora la calidad de este documento, mejora la iluminación, no inventes data, y USA tu modelo de imágenes."
+3. Mejorar en **ChatGPT**, en **un solo chat para las dos caras**: primero el frente con el prompt, se espera la imagen, y en el mismo chat se adjunta el reverso con el mismo prompt. Prompt exacto: "Mejora la calidad de este documento, mejora la iluminación, no inventes data, y USA tu modelo de imágenes."
 4. Descargar el resultado y **comparar cada dato** con la original. GPT llegó a cambiar la línea pequeña de abajo del reverso.
 5. Subir frente y reverso a la reserva. Llenar nombre completo, CC sin puntos, fecha de nacimiento y País/Depto/Ciudad (lugar de nacimiento del reverso).
 6. Mandar los archivos a la Papelera cuando el dueño diga.

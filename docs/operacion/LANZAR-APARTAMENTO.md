@@ -124,7 +124,7 @@ Todo queda "pendiente" en revisión de Google, de 10 min a 1–2 días.
    - Ojo: otra sesión o NovaAI puede crear un duplicado. Revisar la lista después de crear.
 4. **Cédulas:**
    1. Enderezar y recortar cada cara (ffmpeg `perspective=...` → 1200x757 PNG en Descargas).
-   2. ChatGPT: un chat nuevo por cara, prompt corto: "Mejora la calidad de este documento, mejora la iluminación, no inventes data, y USA tu modelo de imágenes."
+   2. ChatGPT: un solo chat (frente, esperar, luego reverso en el mismo chat), prompt corto: "Mejora la calidad de este documento, mejora la iluminación, no inventes data, y USA tu modelo de imágenes."
    3. Descargar con JS (anchor `download`) y **comparar cada dato** con la original.
    4. Subirlas a la reserva y llenar nombre, CC, fecha y lugar de nacimiento.
    5. Mandar los archivos a la Papelera cuando el usuario diga.
